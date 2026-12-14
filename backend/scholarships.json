@@ -1,0 +1,91 @@
+{
+  "district": "Yadgir",
+  "state": "Karnataka",
+  "category": "Education and Scholarships",
+  "scholarships": [
+    {
+      "id": "KARNATAKA_SSP",
+      "name": "Karnataka State Scholarship Portal (SSP)",
+      "level": "State Government",
+      "description": "The Karnataka State Scholarship Portal provides access to scholarship schemes offered by different state government departments.",
+      "eligibility": "Eligibility depends on the scholarship scheme, student category, course, family income and other conditions.",
+      "required_documents": [
+        "Aadhaar card",
+        "Student details",
+        "Income certificate, if required",
+        "Caste certificate, if applicable",
+        "Previous academic marks card",
+        "Bank account details",
+        "College or institution details"
+      ],
+      "application_process": [
+        "Visit the official Karnataka State Scholarship Portal.",
+        "Select the relevant scholarship scheme.",
+        "Check the eligibility requirements.",
+        "Register or log in as instructed.",
+        "Enter the required details and upload documents.",
+        "Submit the application and save the acknowledgement."
+      ],
+      "official_link": "https://ssp.postmatric.karnataka.gov.in/",
+      "status_note": "Check the portal for current schemes, eligibility and application dates."
+    },
+    {
+      "id": "NATIONAL_NSP",
+      "name": "National Scholarship Portal (NSP)",
+      "level": "Central Government",
+      "description": "The National Scholarship Portal provides information and application facilities for multiple scholarships offered by central government departments.",
+      "eligibility": "Eligibility varies by scheme. It may depend on academic performance, family income, category, disability status or course.",
+      "required_documents": [
+        "Aadhaar or other accepted identification details",
+        "Academic marks cards",
+        "Income certificate, if required",
+        "Category certificate, if applicable",
+        "Bank account details",
+        "Institution details",
+        "Other scheme-specific documents"
+      ],
+      "application_process": [
+        "Visit the official National Scholarship Portal.",
+        "Complete One Time Registration (OTR), if required.",
+        "Check the available scholarship schemes.",
+        "Read the eligibility conditions and guidelines.",
+        "Complete the application and upload the required documents.",
+        "Submit the application and track its status."
+      ],
+      "official_link": "https://scholarships.gov.in/",
+      "status_note": "Check the portal for current academic-year schemes and deadlines."
+    },
+
+{
+  "id": "SITARAM_JINDAL",
+  "name": "Sitaram Jindal Foundation Scholarship",
+  "level": "Private Foundation",
+  "description": "The Sitaram Jindal Foundation Scholarship provides financial assistance to eligible students across India to support their education.",
+  "eligibility": "Students studying in Class 11, Class 12, ITI, Diploma, Graduation and Post-Graduation may apply, subject to the Foundation's age, family income, academic and institutional requirements.",
+  "required_documents": [
+    "Latest examination marks card",
+    "Class 10 marks card",
+    "Date of birth proof, if required",
+    "Family income certificate or accepted income proof",
+    "Student bank passbook",
+    "College admission and fee certificate, if applicable",
+    "Hostel certificate, if applicable",
+    "Other applicable supporting certificates"
+  ],
+  "application_process": [
+    "Visit the official Sitaram Jindal Foundation website.",
+    "Read the scholarship eligibility conditions.",
+    "Register and complete the online application.",
+    "Enter personal, educational and bank details.",
+    "Submit the application for initial review.",
+    "After acceptance, download and print the application and annexures.",
+    "Obtain the required institution seal and principal's signature.",
+    "Upload the signed documents through the application portal.",
+    "Submit the application for approval and follow further instructions."
+  ],
+  "official_link": "https://app.sitaramjindalfoundation.org/Student/ApplyStudentScholarship/0",
+  "status_note": "Check the Foundation's official portal for current eligibility, income limits and application requirements."
+}
+
+  ]
+}

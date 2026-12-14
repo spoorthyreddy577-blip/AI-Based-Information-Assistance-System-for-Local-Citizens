@@ -1,0 +1,28 @@
+
+{
+  "medical_information": [
+    {
+      "name": "Ayushman Bharat - Arogya Karnataka",
+      "category": "Government Health Scheme",
+      "level": "Central and Karnataka State Governments",
+      "description": "An integrated health assurance scheme providing healthcare coverage to eligible residents of Karnataka. It includes specified primary, secondary and tertiary healthcare services.",
+      "benefits": "Eligible patients can receive covered medical consultations, investigations and treatment according to the applicable scheme rules and approved treatment packages. Benefits and entitlements differ by beneficiary category.",
+      "eligibility": "Eligible households are determined under applicable National Food Security Act criteria and government rules. Other Karnataka residents may be enrolled under the general patient category with different entitlements. Confirm eligibility before treatment.",
+      "required_documents": [
+        "Aadhaar card or accepted identity details",
+        "PDS or ration card, where applicable",
+        "Mobile number",
+        "Other documents requested by the hospital or enrolment centre"
+      ],
+      "application_process": [
+        "Visit a government health facility or designated enrolment centre.",
+        "Ask the staff about Ayushman Bharat - Arogya Karnataka enrolment.",
+        "Provide Aadhaar and applicable ration-card details.",
+        "Complete the required identity verification.",
+        "Check your eligibility and available treatment coverage.",
+        "Confirm that the hospital and treatment are covered before proceeding."
+      ],
+      "official_link": "https://hfwcom.karnataka.gov.in/"
+    }
+  ]
+}

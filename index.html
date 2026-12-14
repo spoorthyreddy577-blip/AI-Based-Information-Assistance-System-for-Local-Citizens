@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Citizen Assistance System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <h2 data-i18n="logo">AI Citizen Assistant</h2>
+
+        <nav>
+            <a href="#" data-i18n="home">Home</a>
+            <a href="#services" data-i18n="services">Services</a>
+            <a href="#about" data-i18n="about">About Us</a>
+        </nav>
+
+        <select id="language">
+            <option value="en">English</option>
+            <option value="kn">ಕನ್ನಡ</option>
+            <option value="te">తెలుగు</option>
+            <option value="hi">हिन्दी</option>
+        </select>
+        <div class="auth-buttons">
+    <button type="button" id="showLoginButton">Login</button>
+    <button type="button" id="showRegisterButton">Register</button>
+</div>
+
+    </header>
+    
+<!-- USER AUTHENTICATION SECTION -->
+<section id="authSection" style="display: none;">
+
+    <!-- Login Form -->
+    <div id="loginForm">
+        <h2>User Login</h2>
+
+        <form id="loginFormElement">
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p>
+            Don't have an account?
+            <button type="button" id="switchToRegister">
+                Register here
+            </button>
+        </p>
+        <p>
+    Administrator?
+    <button type="button" id="switchToAdminLogin">
+        Admin Login
+    </button>
+</p>
+    </div>
+
+    <!-- Registration Form -->
+    <div id="registerForm" style="display: none;">
+        <h2>Create Your Account</h2>
+
+        <form id="registerFormElement">
+            <input
+                type="text"
+                id="registerName"
+                placeholder="Full name"
+                required
+            >
+
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Email address"
+                required
+            >
+
+            <input
+                type="tel"
+                id="registerPhone"
+                placeholder="Phone number"
+            >
+            <input
+    type="text"
+    id="registerDistrict"
+    placeholder="Enter your district"
+    value="Yadgir"
+    required
+>
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Create password (minimum 8 characters)"
+                minlength="8"
+                required
+            >
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p>
+            Already have an account?
+            <button type="button" id="switchToLogin">
+                Login here
+            </button>
+        </p>
+    </div>
+    
+<!-- ADMIN LOGIN FORM -->
+<div id="adminLoginForm" style="display: none;">
+
+    <h2>Administrator Login</h2>
+
+    <form id="adminLoginFormElement">
+
+        <input
+            type="email"
+            id="adminLoginEmail"
+            placeholder="Admin email address"
+            required
+        >
+
+        <input
+            type="password"
+            id="adminLoginPassword"
+            placeholder="Admin password"
+            required
+        >
+
+        <button type="submit">Admin Login</button>
+
+    </form>
+
+    <p>
+        <button type="button" id="backToUserLogin">
+            Back to User Login
+        </button>
+    </p>
+
+</div>
+
+    <p id="authMessage"></p>
+
+</section>
+
+<!-- USER DASHBOARD -->
+<section id="userDashboard" style="display: none;">
+
+    <h2>Welcome, <span id="profileName"></span>!</h2>
+
+    <div class="profile-details">
+        <h3>My Profile</h3>
+        <p><strong>Name:</strong> <span id="profileFullName"></span></p>
+        <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+        <p><strong>Phone:</strong> <span id="profilePhone"></span></p>
+        <p><strong>District:</strong> <span id="profileDistrict"></span></p>
+    </div>
+
+    <div class="my-applications">
+        <h3>My Applications</h3>
+        <div id="applicationList">
+            <p>Loading your applications...</p>
+        </div>
+    </div>
+
+    <button type="button" id="logoutButton">Logout</button>
+
+</section>
+
+    <!-- Welcome Section -->
+<!-- ADMIN DASHBOARD -->
+<section id="adminDashboard" style="display: none;">
+
+    <h2>Admin Dashboard</h2>
+    <p>Welcome, Administrator!</p>
+
+    <h3>Registered Users</h3>
+
+    <p id="totalUsers">Total Users: 0</p>
+
+    <div style="overflow-x: auto;">
+        <table border="1" cellpadding="10" width="100%">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>District</th>
+                </tr>
+            </thead>
+
+            <tbody id="adminUsersList">
+                <tr>
+                    <td colspan="5">Loading users...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+<!-- GOVERNMENT SCHEME MANAGEMENT -->
+<hr>
+
+<h3>Government Scheme Management</h3>
+
+<h4 id="schemeFormTitle">Add New Scheme</h4>
+
+<form id="adminSchemeForm">
+
+    <input type="hidden" id="editingSchemeId">
+
+    <input type="text" id="schemeId"
+        placeholder="Scheme ID (Example: PM_KISAN)" required>
+
+    <input type="text" id="schemeName"
+        placeholder="Scheme Name" required>
+
+    <input type="text" id="schemeCategory"
+        placeholder="Category" required>
+
+    <input type="text" id="schemeLevel"
+        placeholder="Government Level" required>
+
+    <textarea id="schemeDescription"
+        placeholder="Description" required></textarea>
+
+    <textarea id="schemeBenefits"
+        placeholder="Benefits" required></textarea>
+
+    <textarea id="schemeEligibility"
+        placeholder="Eligibility" required></textarea>
+
+    <textarea id="schemeDocuments"
+        placeholder="Required Documents (one per line)" required></textarea>
+
+    <textarea id="schemeProcess"
+        placeholder="Application Process (one step per line)" required></textarea>
+
+    <input type="url" id="schemeLink"
+        placeholder="Official Website URL" required>
+
+    <button type="submit" id="saveSchemeButton">
+        Add Scheme
+    </button>
+
+    <button type="button" id="cancelSchemeEdit"
+        style="display:none;">
+        Cancel Edit
+    </button>
+
+</form>
+
+<h4>Existing Government Schemes</h4>
+
+<div style="overflow-x:auto;">
+    <table border="1" cellpadding="10" width="100%">
+        <thead>
+            <tr>
+                <th>Scheme ID</th>
+                <th>Scheme Name</th>
+                <th>Category</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="adminSchemesList">
+            <tr>
+                <td colspan="4">Loading schemes...</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+    <button type="button" id="adminLogoutButton">
+    Logout
+</button>
+
+</section>
+
+
+    <main>
+
+        <section class="welcome">
+
+            <h1 data-i18n="welcome">
+                Welcome to AI-Based Information Assistance System
+            </h1>
+
+            <p data-i18n="description">
+                Your trusted digital assistant for government schemes,
+                scholarships, healthcare and citizen services.
+            </p>
+
+            <input
+                type="text"
+                id="searchBox"
+                data-i18n-placeholder="searchPlaceholder"
+                placeholder="Search for schemes, scholarships or services..."
+            >
+
+            <button id="searchButton" data-i18n="searchButton">
+                Search
+            </button>
+
+        </section>
+
+        <!-- Services -->
+        <section id="services">
+
+            <h2 data-i18n="explore">Explore Our Services</h2>
+            
+<div class="services-container">
+
+    <div class="service-card" onclick="openService('scholarships')">
+        <h3>🎓 Scholarships</h3>
+        <p>Find scholarships and check eligibility.</p>
+    </div>
+
+    <div class="service-card" onclick="openService('government')">
+        <h3>🏛️ Government Schemes</h3>
+        <p>Discover government welfare schemes.</p>
+    </div>
+
+    <div class="service-card" onclick="openService('medical')">
+        <h3>🏥 Medical Assistance</h3>
+        <p>Explore healthcare schemes and hospitals.</p>
+    </div>
+
+    <div class="service-card" onclick="openService('agriculture')">
+        <h3>🌾 Agriculture</h3>
+        <p>Find farmer benefits and subsidies.</p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- Service Information Display -->
+<section id="serviceContent" style="display: none;">
+
+    <h2 id="serviceTitle"></h2>
+
+    <div id="serviceDetails"></div>
+
+    <button onclick="backToServices()">← Back to Services</button>
+
+</section>
+
+
+                
+<section class="chatbot" id="chatbot">
+
+    <h2 data-i18n="chatTitle">
+        Need Help? Ask Our AI Assistant
+    </h2>
+
+    <p data-i18n="chatDesc">
+        Ask questions and get guidance about government services.
+    </p>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <h3>🤖 AI Citizen Assistant</h3>
+            <span>Online</span>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+
+            <div class="bot-message">
+                Hello! Welcome to Yadgiri Citizen Assistance.
+                How can I help you today?
+            </div>
+
+        </div>
+
+        <div class="chat-input-area">
+
+            <input
+                type="text"
+                id="userMessage"
+                placeholder="Type your question here..."
+            >
+
+            <button id="sendButton">Send</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- About -->
+        <section id="about">
+
+            <h2 data-i18n="aboutTitle">About Our Platform</h2>
+
+            <p data-i18n="aboutDesc">
+                Our mission is to make government information accessible
+                to every citizen through AI and multilingual assistance.
+            </p>
+
+            <p data-i18n="district">
+                Initial Pilot District: Yadgiri, Karnataka
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p data-i18n="footer">
+            AI Citizen Assistance System | Yadgiri, Karnataka
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</html>

@@ -1,0 +1,100 @@
+{
+  "district": "Yadgir",
+  "state": "Karnataka",
+  "government_information": [
+    {
+      "id": "PM_KISAN",
+      "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "category": "Agriculture",
+      "level": "Central Government",
+      "description": "PM-KISAN is a central government scheme that provides financial assistance to eligible landholding farmer families.",
+      "benefits": "Eligible farmer families receive financial assistance of ₹6,000 per year in three equal instalments, subject to scheme rules.",
+      "eligibility": "Eligibility depends on landholding records and government exclusion criteria. The state government verifies farmer details.",
+      "required_documents": [
+        "Aadhaar details",
+        "Bank account details",
+        "Land ownership records",
+        "Mobile number",
+        "Other documents requested during verification"
+      ],
+      "application_process": [
+        "Visit the official PM-KISAN website.",
+        "Open the Farmers Corner section.",
+        "Choose New Farmer Registration.",
+        "Enter the required details.",
+        "Complete the registration process.",
+        "Wait for government verification.",
+        "Check beneficiary status on the portal."
+      ],
+      "official_link": "https://pmkisan.gov.in/",
+      "status_note": "Check the official portal for current eligibility, exclusions and payment status."
+    },
+    {
+      "id": "ANNA_BHAGYA",
+      "name": "Anna Bhagya Scheme",
+      "category": "Food Security",
+      "level": "Karnataka State Government",
+      "description": "Anna Bhagya is a Karnataka food-security programme intended to support eligible ration-card-holding families.",
+      "benefits": "Food assistance is provided according to the applicable government rules and current implementation.",
+      "eligibility": "Generally intended for eligible BPL and Antyodaya Anna Yojana ration-card holders. Confirm current eligibility through the Food and Civil Supplies Department.",
+      "required_documents": [
+        "Valid ration card",
+        "Aadhaar details of family members, where required",
+        "Address details",
+        "Other documents requested by the department"
+      ],
+      "application_process": [
+        "Check whether your family has an eligible ration card.",
+        "Visit the official Karnataka Ahara portal.",
+        "Check ration-card and beneficiary information.",
+        "For a new ration card, follow the instructions on the official government portal.",
+        "Contact the Food and Civil Supplies Department if assistance is required."
+      ],
+      "official_link": "https://ahara.karnataka.gov.in/",
+      "status_note": "Benefits and eligibility must be checked against current government instructions."
+    },
+    {
+      "id": "SEVA_SINDHU",
+      "name": "Seva Sindhu",
+      "category": "Government Citizen Services",
+      "level": "Karnataka State Government",
+      "description": "Seva Sindhu is an integrated Karnataka government portal that helps citizens access different departmental services online.",
+      "benefits": "Citizens can access available government services, submit applications and track service requests.",
+      "eligibility": "Requirements depend on the individual government service selected.",
+      "required_documents": [
+        "Aadhaar or other accepted identity proof",
+        "Address proof, where required",
+        "Income certificate, where required",
+        "Caste certificate, where applicable",
+        "Other service-specific documents"
+      ],
+      "application_process": [
+        "Visit the official Seva Sindhu portal.",
+        "Register or log in as instructed.",
+        "Select the required government service.",
+        "Read the eligibility and document requirements.",
+        "Fill in the application form.",
+        "Upload the required documents.",
+        "Submit the application and track its status."
+      ],
+      "official_link": "https://sevasindhu.karnataka.gov.in/",
+      "status_note": "Seva Sindhu is a service portal, not a single welfare scheme. Requirements vary by service."
+    },
+    {
+      "id": "QWERTY",
+      "name": "qwerty",
+      "category": "gsm",
+      "level": "1",
+      "description": "1234567",
+      "benefits": "qwertyuiop",
+      "eligibility": "qwertyuiop",
+      "required_documents": [
+        "asdfghjkl;"
+      ],
+      "application_process": [
+        "asdfghjkl;"
+      ],
+      "official_link": "https://qazxsw"
+    }
+  ]
+}

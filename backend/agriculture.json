@@ -1,0 +1,35 @@
+
+{
+  "district": "Yadgir",
+  "state": "Karnataka",
+  "category": "Agriculture and Farmer Assistance",
+  "agriculture_information": [
+    {
+      "id": "PM_KISAN",
+      "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "category": "Agriculture",
+      "level": "Central Government",
+      "description": "PM-KISAN is a central government scheme that provides financial assistance to eligible landholding farmer families.",
+      "benefits": "Eligible farmer families receive financial assistance of ₹6,000 per year in three equal instalments, subject to scheme rules.",
+      "eligibility": "Eligibility depends on landholding records and government exclusion criteria. The state government verifies farmer details.",
+      "required_documents": [
+        "Aadhaar details",
+        "Bank account details",
+        "Land ownership records",
+        "Mobile number",
+        "Other documents requested during verification"
+      ],
+      "application_process": [
+        "Visit the official PM-KISAN website.",
+        "Open the Farmers Corner section.",
+        "Choose New Farmer Registration.",
+        "Enter the required details.",
+        "Complete the registration process.",
+        "Wait for government verification.",
+        "Check beneficiary status on the portal."
+      ],
+      "official_link": "https://pmkisan.gov.in/",
+      "status_note": "Check the official portal for current eligibility, exclusions and payment status."
+    }
+  ]
+}
