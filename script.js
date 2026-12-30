@@ -1,4 +1,10 @@
-
+// Backend API configuration
+const API_BASE_URL = (
+    window.location.hostname === "127.0.0.1" ||
+    window.location.hostname === "localhost"
+)
+    ? "http://127.0.0.1:5001"
+    : "";
 // Website translations
 const translations = {
 
@@ -296,7 +302,7 @@ async function sendMessage() {
 
     try {
 
-        const response = await fetch("http://127.0.0.1:5001/chat", {
+        const response = await fetch(`${API_BASE_URL}/chat`, {
 
             method: "POST",
 
@@ -443,7 +449,7 @@ async function searchWebsite() {
         });
 
         const response = await fetch(
-            `http://127.0.0.1:5001/api/search?${params.toString()}`
+            `${API_BASE_URL}/api/search?${params.toString()}`
         );
 
         const data = await response.json();
@@ -752,7 +758,7 @@ if (category === "government") {
     });
 
     // 2. Load additional schemes from the backend
-    fetch("http://127.0.0.1:5001/api/schemes")
+    fetch(`${API_BASE_URL}/api/schemes`)
         .then(response => {
 
             if (!response.ok) {
@@ -1525,7 +1531,7 @@ currentDetailType = type;
         // Load details for backend-added government schemes
     if (!["pmkisan", "ayushman", "awas"].includes(type)) {
 
-        fetch("http://127.0.0.1:5001/api/schemes")
+        fetch(`${API_BASE_URL}/api/schemes`)
             .then(response => {
                 if (!response.ok) {
                     throw new Error("Unable to load scheme details.");
@@ -2150,7 +2156,7 @@ window.backToServices = function() {
 
 // AUTHENTICATION SYSTEM
 
-const AUTH_API_URL = "http://127.0.0.1:5001";
+const AUTH_API_URL = API_BASE_URL;
 const authSection = document.getElementById("authSection");
 const loginForm = document.getElementById("loginForm");
 const registerForm = document.getElementById("registerForm");
@@ -2634,12 +2640,13 @@ document.getElementById("registerFormElement").addEventListener("submit", async 
 
     try {
         const response = await fetch(`${AUTH_API_URL}/api/register`, {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(details)
-        });
+    method: "POST",
+    credentials: "include",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify(details)
+});
 
         const data = await response.json();
 

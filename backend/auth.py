@@ -55,11 +55,17 @@ def register():
         }), 201
 
     except Exception as error:
-        if "UNIQUE constraint failed" in str(error):
+        connection.connection.rollback()
+
+        if (
+            "UNIQUE constraint failed" in str(error)
+            or getattr(error, "sqlstate", None) == "23505"
+        ):
             return jsonify({
                 "status": "Error",
                 "message": "This email is already registered."
             }), 409
+
         raise
 
     finally:

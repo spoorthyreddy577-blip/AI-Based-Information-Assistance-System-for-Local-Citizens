@@ -12,6 +12,15 @@ app.secret_key = os.environ.get(
     "development-secret-change-before-deployment"
 )
 
+# Session cookie configuration
+IS_PRODUCTION = os.environ.get("FLASK_ENV") == "production"
+
+app.config.update(
+    SESSION_COOKIE_HTTPONLY=True,
+    SESSION_COOKIE_SAMESITE="Lax",
+    SESSION_COOKIE_SECURE=IS_PRODUCTION
+)
+
 # Allow frontend to communicate with backend
 CORS(
     app,

@@ -22,3 +22,7 @@ __pycache__/
 
 # Virtual environment
 venv/
+
+# Deployment preparation files
+*.before_postgres
+migrate_to_neon.py
