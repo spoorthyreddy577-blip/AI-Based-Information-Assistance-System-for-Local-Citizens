@@ -5,6 +5,65 @@
   "category": "Agriculture and Farmer Assistance",
   "agriculture_information": [
     {
+      "id": "PMFBY",
+      "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "category": "Agriculture",
+      "level": "Central Government",
+      "description": "PMFBY is a crop insurance scheme that provides financial protection to farmers against crop losses caused by specified natural calamities, pests and diseases.",
+      "benefits": "Provides insurance coverage and financial support for eligible crop losses. It helps stabilize farmers' income and reduce financial risks associated with farming.",
+      "eligibility": "Farmers growing notified crops in notified areas who have an insurable interest in the crop are eligible, subject to scheme conditions and application deadlines.",
+      "required_documents": [
+        "Aadhaar card",
+        "Bank account details",
+        "Land ownership or cultivation records",
+        "Sowing certificate or applicable land documents",
+        "Crop and cultivation details",
+        "Tenant agreement or other accepted proof, if applicable"
+      ],
+      "application_process": [
+        "Visit the official PMFBY website.",
+        "Open the Farmer Corner section.",
+        "Register or log in.",
+        "Select the relevant crop insurance scheme.",
+        "Enter the required farmer and crop details.",
+        "Upload the required documents.",
+        "Pay the applicable insurance premium.",
+        "Submit the application and track its status."
+      ],
+      "official_link": "https://pmfby.gov.in/",
+      "status_note": "Check the official portal for notified crops, insurance premiums, application deadlines and eligibility."
+    },
+    {
+      "id": "KCC",
+      "name": "Kisan Credit Card (KCC)",
+      "category": "Agriculture",
+      "level": "Central Government",
+      "description": "The Kisan Credit Card scheme provides farmers with timely and affordable credit through banks for agricultural and allied activities.",
+      "benefits": "Helps farmers meet cultivation expenses, purchase agricultural inputs, manage post-harvest expenses and meet other eligible farming requirements. Interest benefits are subject to applicable government rules.",
+      "eligibility": "Individual farmers, joint borrowers, owner cultivators, tenant farmers, oral lessees, sharecroppers and eligible Self Help Groups or Joint Liability Groups may apply, subject to bank requirements.",
+      "required_documents": [
+        "Completed application form",
+        "Aadhaar card or other accepted identity proof",
+        "Address proof",
+        "Passport-size photographs",
+        "Landholding or cultivation records",
+        "Details of crops grown and cultivated area",
+        "Bank account details",
+        "Other documents requested by the bank"
+      ],
+      "application_process": [
+        "Visit a participating bank or its official website.",
+        "Ask for the Kisan Credit Card application.",
+        "Complete the application form.",
+        "Provide the required identity and agricultural documents.",
+        "Submit the application to the bank.",
+        "The bank verifies the details and assesses eligibility.",
+        "If approved, the bank issues the Kisan Credit Card."
+      ],
+      "official_link": "https://web.umang.gov.in/landing/scheme/detail/kisan-credit-card_kcc.html",
+      "status_note": "Credit limits, interest rates, security requirements and approval depend on current government rules and the lending bank."
+    },
+    {
       "id": "PM_KISAN",
       "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
       "category": "Agriculture",

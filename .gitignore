@@ -8,3 +8,17 @@ __pycache__/
 *.db
 *.sqlite3
 
+# Local cookies and session credentials
+cookies.txt
+admincookies.txt
+
+# Local backup files
+*.backup
+*_backup.json
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/

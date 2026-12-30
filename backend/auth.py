@@ -153,6 +153,7 @@ def logout():
     })
 
 # SUBMIT SCHEME APPLICATION
+
 @auth_bp.route("/api/applications", methods=["POST"])
 def submit_application():
 
@@ -166,12 +167,26 @@ def submit_application():
 
     scheme_id = data.get("scheme_id", "").strip()
     scheme_name = data.get("scheme_name", "").strip()
+    category = data.get("category", "Scholarships").strip()
     application_details = data.get("application_details", "")
+
+    allowed_categories = [
+        "Scholarships",
+        "Government Schemes",
+        "Medical Assistance",
+        "Agriculture"
+    ]
 
     if not scheme_id or not scheme_name:
         return jsonify({
             "status": "Error",
             "message": "Scheme ID and scheme name are required."
+        }), 400
+
+    if category not in allowed_categories:
+        return jsonify({
+            "status": "Error",
+            "message": "Invalid application category."
         }), 400
 
     if not isinstance(application_details, str):
@@ -183,12 +198,13 @@ def submit_application():
     try:
         connection.execute("""
             INSERT INTO applications
-            (user_id, scheme_id, scheme_name, application_details)
-            VALUES (?, ?, ?, ?)
+            (user_id, scheme_id, scheme_name, category, application_details)
+            VALUES (?, ?, ?, ?, ?)
         """, (
             session["user_id"],
             scheme_id,
             scheme_name,
+            category,
             application_details
         ))
 
@@ -196,14 +212,20 @@ def submit_application():
 
         return jsonify({
             "status": "Success",
-            "message": "Application submitted successfully."
+            "message": "Application recorded successfully."
         }), 201
 
     finally:
         connection.close()
 
 
+
 # VIEW USER APPLICATIONS
+
+# =====================================
+# CITIZEN API - VIEW MY APPLICATIONS
+# =====================================
+
 @auth_bp.route("/api/applications", methods=["GET"])
 def get_applications():
 
@@ -217,8 +239,13 @@ def get_applications():
 
     try:
         applications = connection.execute("""
-            SELECT id, scheme_id, scheme_name,
-                   application_details, status, submitted_at
+            SELECT
+                id,
+                scheme_id,
+                scheme_name,
+                category,
+                status,
+                submitted_at
             FROM applications
             WHERE user_id = ?
             ORDER BY id DESC
@@ -226,11 +253,13 @@ def get_applications():
 
         return jsonify({
             "status": "Success",
+            "total_applications": len(applications),
             "applications": [dict(app) for app in applications]
         })
 
     finally:
         connection.close()
+
 
 # =====================================
 # ADMIN API - VIEW ALL REGISTERED USERS
@@ -290,54 +319,7 @@ def get_all_users():
 # ADMIN API - VIEW ALL APPLICATIONS
 # =====================================
 
-@auth_bp.route("/api/admin/applications", methods=["GET"])
-def get_all_applications():
 
-    if "user_id" not in session:
-        return jsonify({
-            "status": "Error",
-            "message": "Please log in first."
-        }), 401
-
-    connection = get_db_connection()
-
-    try:
-        current_user = connection.execute(
-            "SELECT role FROM users WHERE id = ?",
-            (session["user_id"],)
-        ).fetchone()
-
-        if current_user is None or current_user["role"] != "admin":
-            return jsonify({
-                "status": "Error",
-                "message": "Admin access required."
-            }), 403
-
-        applications = connection.execute("""
-            SELECT
-                applications.id,
-                applications.user_id,
-                users.full_name,
-                users.email,
-                applications.scheme_id,
-                applications.scheme_name,
-                applications.application_details,
-                applications.status,
-                applications.submitted_at
-            FROM applications
-            JOIN users
-            ON applications.user_id = users.id
-            ORDER BY applications.id DESC
-        """).fetchall()
-
-        return jsonify({
-            "status": "Success",
-            "total_applications": len(applications),
-            "applications": [dict(app) for app in applications]
-        })
-
-    finally:
-        connection.close()
 
 # =====================================
 # ADMIN API - UPDATE APPLICATION STATUS

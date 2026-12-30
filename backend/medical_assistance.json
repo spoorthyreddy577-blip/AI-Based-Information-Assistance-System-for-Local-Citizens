@@ -2,26 +2,103 @@
 {
   "medical_information": [
     {
-      "name": "Ayushman Bharat - Arogya Karnataka",
-      "category": "Government Health Scheme",
-      "level": "Central and Karnataka State Governments",
-      "description": "An integrated health assurance scheme providing healthcare coverage to eligible residents of Karnataka. It includes specified primary, secondary and tertiary healthcare services.",
-      "benefits": "Eligible patients can receive covered medical consultations, investigations and treatment according to the applicable scheme rules and approved treatment packages. Benefits and entitlements differ by beneficiary category.",
-      "eligibility": "Eligible households are determined under applicable National Food Security Act criteria and government rules. Other Karnataka residents may be enrolled under the general patient category with different entitlements. Confirm eligibility before treatment.",
-      "required_documents": [
-        "Aadhaar card or accepted identity details",
-        "PDS or ration card, where applicable",
-        "Mobile number",
-        "Other documents requested by the hospital or enrolment centre"
-      ],
-      "application_process": [
-        "Visit a government health facility or designated enrolment centre.",
-        "Ask the staff about Ayushman Bharat - Arogya Karnataka enrolment.",
-        "Provide Aadhaar and applicable ration-card details.",
-        "Complete the required identity verification.",
-        "Check your eligibility and available treatment coverage.",
-        "Confirm that the hospital and treatment are covered before proceeding."
-      ],
+      "id": "AYUSHMAN_BHARAT",
+      "name": {
+        "en": "Ayushman Bharat - Arogya Karnataka",
+        "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ - ಆರೋಗ್ಯ ಕರ್ನಾಟಕ",
+        "te": "ఆయుష్మాన్ భారత్ - ఆరోగ్య కర్ణాటక",
+        "hi": "आयुष्मान भारत - आरोग्य कर्नाटक"
+      },
+      "category": {
+        "en": "Government Health Scheme",
+        "kn": "ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಯೋಜನೆ",
+        "te": "ప్రభుత్వ ఆరోగ్య పథకం",
+        "hi": "सरकारी स्वास्थ्य योजना"
+      },
+      "level": {
+        "en": "Central and Karnataka State Governments",
+        "kn": "ಕೇಂದ್ರ ಮತ್ತು ಕರ್ನಾಟಕ ರಾಜ್ಯ ಸರ್ಕಾರಗಳು",
+        "te": "కేంద్ర మరియు కర్ణాటక రాష్ట్ర ప్రభుత్వాలు",
+        "hi": "केंद्र और कर्नाटक राज्य सरकारें"
+      },
+      "description": {
+        "en": "An integrated health assurance scheme providing healthcare coverage to eligible residents of Karnataka. It includes specified primary, secondary and tertiary healthcare services.",
+        "kn": "ಕರ್ನಾಟಕದ ಅರ್ಹ ನಿವಾಸಿಗಳಿಗೆ ಆರೋಗ್ಯ ಸೇವೆಗಳ ಸೌಲಭ್ಯ ಒದಗಿಸುವ ಸಮಗ್ರ ಆರೋಗ್ಯ ಯೋಜನೆಯಾಗಿದೆ. ಇದು ನಿರ್ದಿಷ್ಟ ಪ್ರಾಥಮಿಕ, ದ್ವಿತೀಯ ಮತ್ತು ತೃತೀಯ ಹಂತದ ಆರೋಗ್ಯ ಸೇವೆಗಳನ್ನು ಒಳಗೊಂಡಿದೆ.",
+        "te": "కర్ణాటకలో అర్హులైన నివాసితులకు ఆరోగ్య సేవల కవరేజీ అందించే సమగ్ర ఆరోగ్య పథకం. ఇందులో నిర్దిష్ట ప్రాథమిక, ద్వితీయ మరియు తృతీయ స్థాయి ఆరోగ్య సేవలు ఉంటాయి.",
+        "hi": "यह कर्नाटक के पात्र निवासियों को स्वास्थ्य सेवाओं का कवरेज प्रदान करने वाली एक एकीकृत स्वास्थ्य योजना है। इसमें निर्धारित प्राथमिक, द्वितीयक और तृतीयक स्वास्थ्य सेवाएँ शामिल हैं।"
+      },
+      "benefits": {
+        "en": "Eligible patients can receive covered medical consultations, investigations and treatment according to the applicable scheme rules and approved treatment packages. Benefits and entitlements differ by beneficiary category.",
+        "kn": "ಅರ್ಹ ರೋಗಿಗಳು ಯೋಜನೆಯ ನಿಯಮಗಳು ಮತ್ತು ಅನುಮೋದಿತ ಚಿಕಿತ್ಸಾ ಪ್ಯಾಕೇಜ್‌ಗಳ ಪ್ರಕಾರ ವೈದ್ಯಕೀಯ ಸಲಹೆ, ಪರೀಕ್ಷೆಗಳು ಮತ್ತು ಚಿಕಿತ್ಸೆಯನ್ನು ಪಡೆಯಬಹುದು. ಸೌಲಭ್ಯಗಳು ಫಲಾನುಭವಿಗಳ ವರ್ಗಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತವೆ.",
+        "te": "అర్హులైన రోగులు పథకం నియమాలు మరియు ఆమోదించిన చికిత్సా ప్యాకేజీల ప్రకారం వైద్య సంప్రదింపులు, పరీక్షలు మరియు చికిత్స పొందవచ్చు. ప్రయోజనాలు లబ్ధిదారుల వర్గాన్ని బట్టి మారుతాయి.",
+        "hi": "पात्र मरीज योजना के नियमों और स्वीकृत उपचार पैकेज के अनुसार चिकित्सा परामर्श, जाँच और उपचार प्राप्त कर सकते हैं। लाभ लाभार्थी की श्रेणी के अनुसार अलग-अलग होते हैं।"
+      },
+      "eligibility": {
+        "en": "Eligible households are determined under applicable National Food Security Act criteria and government rules. Other Karnataka residents may be enrolled under the general patient category with different entitlements. Confirm eligibility before treatment.",
+        "kn": "ರಾಷ್ಟ್ರೀಯ ಆಹಾರ ಭದ್ರತಾ ಕಾಯ್ದೆಯ ಮಾನದಂಡಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ನಿಯಮಗಳ ಪ್ರಕಾರ ಅರ್ಹ ಕುಟುಂಬಗಳನ್ನು ನಿರ್ಧರಿಸಲಾಗುತ್ತದೆ. ಇತರ ಕರ್ನಾಟಕ ನಿವಾಸಿಗಳು ಸಾಮಾನ್ಯ ರೋಗಿಗಳ ವರ್ಗದಲ್ಲಿ ನೋಂದಾಯಿಸಿಕೊಳ್ಳಬಹುದು. ಚಿಕಿತ್ಸೆಗೆ ಮೊದಲು ಅರ್ಹತೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "te": "జాతీయ ఆహార భద్రతా చట్టం ప్రమాణాలు మరియు ప్రభుత్వ నియమాల ప్రకారం అర్హులైన కుటుంబాలను నిర్ణయిస్తారు. ఇతర కర్ణాటక నివాసితులు సాధారణ రోగుల విభాగంలో నమోదు కావచ్చు. చికిత్సకు ముందు అర్హతను నిర్ధారించుకోండి.",
+        "hi": "पात्र परिवारों का निर्धारण राष्ट्रीय खाद्य सुरक्षा अधिनियम के मानदंडों और सरकारी नियमों के अनुसार किया जाता है। कर्नाटक के अन्य निवासी सामान्य मरीज श्रेणी में पंजीकरण करा सकते हैं। उपचार से पहले पात्रता की पुष्टि करें।"
+      },
+      "required_documents": {
+        "en": [
+          "Aadhaar card or accepted identity details",
+          "PDS or ration card, where applicable",
+          "Mobile number",
+          "Other documents requested by the hospital or enrolment centre"
+        ],
+        "kn": [
+          "ಆಧಾರ್ ಕಾರ್ಡ್ ಅಥವಾ ಮಾನ್ಯ ಗುರುತಿನ ವಿವರಗಳು",
+          "ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಪಡಿತರ ಚೀಟಿ",
+          "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+          "ಆಸ್ಪತ್ರೆ ಅಥವಾ ನೋಂದಣಿ ಕೇಂದ್ರ ಕೇಳುವ ಇತರ ದಾಖಲೆಗಳು"
+        ],
+        "te": [
+          "ఆధార్ కార్డు లేదా ఆమోదించిన గుర్తింపు వివరాలు",
+          "అవసరమైతే రేషన్ కార్డు",
+          "మొబైల్ నంబర్",
+          "ఆసుపత్రి లేదా నమోదు కేంద్రం కోరిన ఇతర పత్రాలు"
+        ],
+        "hi": [
+          "आधार कार्ड या मान्य पहचान विवरण",
+          "आवश्यकता होने पर राशन कार्ड",
+          "मोबाइल नंबर",
+          "अस्पताल या नामांकन केंद्र द्वारा माँगे गए अन्य दस्तावेज़"
+        ]
+      },
+      "application_process": {
+        "en": [
+          "Visit a government health facility or designated enrolment centre.",
+          "Ask the staff about Ayushman Bharat - Arogya Karnataka enrolment.",
+          "Provide Aadhaar and applicable ration-card details.",
+          "Complete the required identity verification.",
+          "Check your eligibility and available treatment coverage.",
+          "Confirm that the hospital and treatment are covered before proceeding."
+        ],
+        "kn": [
+          "ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರ ಅಥವಾ ನಿಗದಿತ ನೋಂದಣಿ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
+          "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ - ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ನೋಂದಣಿ ಕುರಿತು ಸಿಬ್ಬಂದಿಯನ್ನು ವಿಚಾರಿಸಿ.",
+          "ಆಧಾರ್ ಮತ್ತು ಅಗತ್ಯವಿರುವ ಪಡಿತರ ಚೀಟಿ ವಿವರಗಳನ್ನು ನೀಡಿ.",
+          "ಅಗತ್ಯ ಗುರುತಿನ ಪರಿಶೀಲನೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.",
+          "ನಿಮ್ಮ ಅರ್ಹತೆ ಮತ್ತು ಲಭ್ಯವಿರುವ ಚಿಕಿತ್ಸಾ ಸೌಲಭ್ಯಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+          "ಚಿಕಿತ್ಸೆ ಪಡೆಯುವ ಮೊದಲು ಆಸ್ಪತ್ರೆ ಮತ್ತು ಚಿಕಿತ್ಸೆಯು ಯೋಜನೆಯಡಿ ಒಳಗೊಂಡಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+        ],
+        "te": [
+          "ప్రభుత్వ ఆరోగ్య కేంద్రం లేదా నియమిత నమోదు కేంద్రాన్ని సందర్శించండి.",
+          "ఆయుష్మాన్ భారత్ - ఆరోగ్య కర్ణాటక నమోదు గురించి సిబ్బందిని అడగండి.",
+          "ఆధార్ మరియు అవసరమైన రేషన్ కార్డు వివరాలను సమర్పించండి.",
+          "అవసరమైన గుర్తింపు ధృవీకరణను పూర్తి చేయండి.",
+          "మీ అర్హత మరియు అందుబాటులో ఉన్న చికిత్సా సౌకర్యాలను తనిఖీ చేయండి.",
+          "చికిత్సకు ముందు ఆసుపత్రి మరియు చికిత్స పథకంలో ఉన్నాయో లేదో నిర్ధారించుకోండి."
+        ],
+        "hi": [
+          "सरकारी स्वास्थ्य केंद्र या निर्धारित नामांकन केंद्र पर जाएँ।",
+          "आयुष्मान भारत - आरोग्य कर्नाटक पंजीकरण के बारे में कर्मचारियों से पूछें।",
+          "आधार और आवश्यक राशन कार्ड विवरण दें।",
+          "आवश्यक पहचान सत्यापन पूरा करें।",
+          "अपनी पात्रता और उपलब्ध उपचार सुविधाओं की जाँच करें।",
+          "उपचार शुरू करने से पहले पुष्टि करें कि अस्पताल और उपचार योजना के अंतर्गत आते हैं।"
+        ]
+      },
       "official_link": "https://hfwcom.karnataka.gov.in/"
     }
   ]

@@ -44,18 +44,33 @@ def init_db():
             ADD COLUMN role TEXT NOT NULL DEFAULT 'user'
         """)
 
-    connection.execute("""
+        connection.execute("""
         CREATE TABLE IF NOT EXISTS applications (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             user_id INTEGER NOT NULL,
             scheme_id TEXT NOT NULL,
             scheme_name TEXT NOT NULL,
+            category TEXT DEFAULT 'Scholarships',
             application_details TEXT,
             status TEXT DEFAULT 'Submitted',
             submitted_at TEXT DEFAULT CURRENT_TIMESTAMP,
             FOREIGN KEY (user_id) REFERENCES users(id)
         )
     """)
+
+    # Add category column to existing databases
+    application_columns = [
+        row["name"]
+        for row in connection.execute(
+            "PRAGMA table_info(applications)"
+        ).fetchall()
+    ]
+
+    if "category" not in application_columns:
+        connection.execute("""
+            ALTER TABLE applications
+            ADD COLUMN category TEXT DEFAULT 'Scholarships'
+        """)
 
     connection.commit()
     connection.close()

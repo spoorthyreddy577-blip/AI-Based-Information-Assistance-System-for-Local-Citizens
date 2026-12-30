@@ -36,7 +36,7 @@
 </div>
 
     </header>
-    
+
 <!-- USER AUTHENTICATION SECTION -->
 <section id="authSection" style="display: none;">
 
@@ -126,7 +126,7 @@
             </button>
         </p>
     </div>
-    
+
 <!-- ADMIN LOGIN FORM -->
 <div id="adminLoginForm" style="display: none;">
 
@@ -218,7 +218,80 @@
             </tbody>
         </table>
     </div>
-    
+
+
+<!-- ADMIN DASHBOARD STATISTICS -->
+
+
+<div class="admin-statistics">
+
+    <div class="stat-card">
+        <h3>Total Registered Citizens</h3>
+        <p id="totalCitizensStat">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Applications</h3>
+        <p id="totalApplicationsStat">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Approved Applications</h3>
+        <p id="approvedApplicationsStat">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pending Applications</h3>
+        <p id="pendingApplicationsStat">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Rejected Applications</h3>
+        <p id="rejectedApplicationsStat">0</p>
+    </div>
+
+</div>
+
+
+<!-- APPLICATION STATUS CHART -->
+<div class="admin-chart-section">
+    <h3>Application Status Overview</h3>
+
+    <div class="status-chart">
+        <div class="chart-item">
+            <span>Submitted</span>
+            <div class="chart-bar">
+                <div id="submittedBar" class="bar submitted-bar"></div>
+            </div>
+            <strong id="submittedCount">0</strong>
+        </div>
+
+        <div class="chart-item">
+            <span>Under Review</span>
+            <div class="chart-bar">
+                <div id="underReviewBar" class="bar review-bar"></div>
+            </div>
+            <strong id="underReviewCount">0</strong>
+        </div>
+
+        <div class="chart-item">
+            <span>Approved</span>
+            <div class="chart-bar">
+                <div id="approvedBar" class="bar approved-bar"></div>
+            </div>
+            <strong id="approvedCount">0</strong>
+        </div>
+
+        <div class="chart-item">
+            <span>Rejected</span>
+            <div class="chart-bar">
+                <div id="rejectedBar" class="bar rejected-bar"></div>
+            </div>
+            <strong id="rejectedCount">0</strong>
+        </div>
+    </div>
+</div>
+
 <!-- GOVERNMENT SCHEME MANAGEMENT -->
 <hr>
 
@@ -292,8 +365,67 @@
     </table>
 </div>
 
+<!-- APPLICATION MANAGEMENT -->
+<hr>
+
+<h3>Application Management</h3>
+
+<p id="totalApplications">Total Applications: 0</p>
+<div class="application-search">
+    <input
+        type="text"
+        id="applicationSearch"
+        placeholder="Search by citizen name, email or scheme..."
+        oninput="filterAdminApplications()"
+    >
+</div>
+<div class="application-filter">
+    <select id="applicationCategoryFilter"
+            onchange="filterAdminApplications()">
+        <option value="">All Categories</option>
+        <option value="Scholarships">Scholarships</option>
+        <option value="Government Schemes">Government Schemes</option>
+        <option value="Medical Assistance">Medical Assistance</option>
+        <option value="Agriculture">Agriculture</option>
+    </select>
+</div>
+<div class="application-filter">
+    <select id="applicationStatusFilter"
+            onchange="filterAdminApplications()">
+        <option value="">All Statuses</option>
+        <option value="Submitted">Submitted</option>
+        <option value="Under Review">Under Review</option>
+        <option value="Approved">Approved</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+</div>
+
+<div style="overflow-x: auto;">
+    <table border="1" cellpadding="10" width="100%">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Citizen Name</th>
+                <th>Email</th>
+                <th>Scheme Name</th>
+                <th>Category</th>
+                <th>Application Date</th>
+                <th>Status</th>
+<th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="adminApplicationsList">
+            <tr>
+                <td colspan="8">Loading applications...</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
     <button type="button" id="adminLogoutButton">
     Logout
+
 </button>
 
 </section>
@@ -329,27 +461,27 @@
         <section id="services">
 
             <h2 data-i18n="explore">Explore Our Services</h2>
-            
+
 <div class="services-container">
 
     <div class="service-card" onclick="openService('scholarships')">
-        <h3>🎓 Scholarships</h3>
-        <p>Find scholarships and check eligibility.</p>
+        <h3 data-i18n="scholarships">🎓 Scholarships</h3>
+        <p data-i18n="scholarshipDesc">Find scholarships and check eligibility.</p>
     </div>
 
     <div class="service-card" onclick="openService('government')">
-        <h3>🏛️ Government Schemes</h3>
-        <p>Discover government welfare schemes.</p>
+        <h3 data-i18n="government">🏛️ Government Schemes</h3>
+        <p data-i18n="governmentDesc">Discover government welfare schemes.</p>
     </div>
 
     <div class="service-card" onclick="openService('medical')">
-        <h3>🏥 Medical Assistance</h3>
-        <p>Explore healthcare schemes and hospitals.</p>
+        <h3 data-i18n="medical">🏥 Medical Assistance</h3>
+        <p data-i18n="medicalDesc">Explore healthcare schemes and hospitals.</p>
     </div>
 
     <div class="service-card" onclick="openService('agriculture')">
-        <h3>🌾 Agriculture</h3>
-        <p>Find farmer benefits and subsidies.</p>
+        <h3 data-i18n="agriculture">🌾 Agriculture</h3>
+        <p data-i18n="agricultureDesc">Find farmer benefits and subsidies.</p>
     </div>
 
 </div>
@@ -368,7 +500,7 @@
 </section>
 
 
-                
+
 <section class="chatbot" id="chatbot">
 
     <h2 data-i18n="chatTitle">
@@ -385,13 +517,15 @@
             <h3>🤖 AI Citizen Assistant</h3>
             <span>Online</span>
         </div>
-
+<button id="clearChatButton" type="button" data-i18n="clearChat">
+    Clear Chat
+</button>
         <div class="chat-messages" id="chatMessages">
 
-            <div class="bot-message">
-                Hello! Welcome to Yadgiri Citizen Assistance.
-                How can I help you today?
-            </div>
+
+             <div class="bot-message" data-i18n="chatWelcome">
+    Hello! Welcome to Yadgir Citizen Assistance. How can I help you today?
+</div>
 
         </div>
 
@@ -437,6 +571,7 @@
         </p>
     </footer>
 
-    <script src="script.js"></script>
+        <script src="script.js"></script>
 
+</body>
 </html>

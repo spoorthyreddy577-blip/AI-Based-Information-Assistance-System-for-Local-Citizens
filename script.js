@@ -3,6 +3,7 @@
 const translations = {
 
     en: {
+        chatWelcome: "Hello! Welcome to Yadgir Citizen Assistance. How can I help you today?",
         logo: "AI Citizen Assistant",
         home: "Home",
         services: "Services",
@@ -26,10 +27,17 @@ const translations = {
         aboutTitle: "About Our Platform",
         aboutDesc: "Our mission is to make government information accessible to every citizen through AI and multilingual assistance.",
         district: "Initial Pilot District: Yadgiri, Karnataka",
-        footer: "AI Citizen Assistance System | Yadgiri, Karnataka"
+        footer: "AI Citizen Assistance System | Yadgiri, Karnataka",
+        clearChat: "Clear Chat",
+        searchResults: "Search Results",
+        searching: "Searching...",
+        noResults: "No matching information found. Try another keyword.",
+        exploreButton: "Explore",
+
     },
 
     kn: {
+        chatWelcome: "ನಮಸ್ಕಾರ! ಯಾದಗಿರಿ ನಾಗರಿಕ ಸಹಾಯ ಕೇಂದ್ರಕ್ಕೆ ಸ್ವಾಗತ. ಇಂದು ನಾನು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?",
         logo: "AI ನಾಗರಿಕ ಸಹಾಯಕ",
         home: "ಮುಖಪುಟ",
         services: "ಸೇವೆಗಳು",
@@ -53,10 +61,16 @@ const translations = {
         aboutTitle: "ನಮ್ಮ ವೇದಿಕೆಯ ಬಗ್ಗೆ",
         aboutDesc: "AI ಮತ್ತು ಬಹುಭಾಷಾ ಸಹಾಯದ ಮೂಲಕ ಸರ್ಕಾರಿ ಮಾಹಿತಿಯನ್ನು ಪ್ರತಿಯೊಬ್ಬ ನಾಗರಿಕನಿಗೂ ತಲುಪಿಸುವುದು ನಮ್ಮ ಉದ್ದೇಶ.",
         district: "ಆರಂಭಿಕ ಜಿಲ್ಲೆ: ಯಾದಗಿರಿ, ಕರ್ನಾಟಕ",
-        footer: "AI ನಾಗರಿಕ ಸಹಾಯಕ | ಯಾದಗಿರಿ, ಕರ್ನಾಟಕ"
+        footer: "AI ನಾಗರಿಕ ಸಹಾಯಕ | ಯಾದಗಿರಿ, ಕರ್ನಾಟಕ",
+        clearChat: "ಚಾಟ್ ತೆರವುಗೊಳಿಸಿ",
+        searchResults: "ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು",
+        searching: "ಹುಡುಕಲಾಗುತ್ತಿದೆ...",
+        noResults: "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಯ ಮಾಹಿತಿ ಕಂಡುಬಂದಿಲ್ಲ. ಬೇರೆ ಪದವನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
+        exploreButton: "ವೀಕ್ಷಿಸಿ",
     },
 
     te: {
+        chatWelcome: "నమస్కారం! యాదగిరి పౌర సహాయ కేంద్రానికి స్వాగతం. ఈరోజు నేను మీకు ఎలా సహాయం చేయగలను?",
         logo: "AI పౌర సహాయకుడు",
         home: "హోమ్",
         services: "సేవలు",
@@ -80,10 +94,17 @@ const translations = {
         aboutTitle: "మా ప్లాట్‌ఫారమ్ గురించి",
         aboutDesc: "AI మరియు బహుభాషా సహాయంతో ప్రభుత్వ సమాచారాన్ని ప్రతి పౌరుడికి అందించడం మా లక్ష్యం.",
         district: "ప్రారంభ జిల్లా: యాదగిరి, కర్ణాటక",
-        footer: "AI పౌర సహాయకుడు | యాదగిరి, కర్ణాటక"
+        footer: "AI పౌర సహాయకుడు | యాదగిరి, కర్ణాటక",
+        clearChat: "చాట్ తొలగించండి",
+        searchResults: "శోధన ఫలితాలు",
+        searching: "వెతుకుతోంది...",
+        noResults: "సరిపోలే సమాచారం కనుగొనబడలేదు. మరో పదాన్ని ప్రయత్నించండి.",
+        exploreButton: "చూడండి",
+
     },
 
     hi: {
+        chatWelcome: "नमस्कार! यादगीर नागरिक सहायता केंद्र में आपका स्वागत है। आज मैं आपकी कैसे सहायता कर सकता हूँ?",
         logo: "AI नागरिक सहायक",
         home: "होम",
         services: "सेवाएँ",
@@ -107,7 +128,12 @@ const translations = {
         aboutTitle: "हमारे प्लेटफॉर्म के बारे में",
         aboutDesc: "AI और बहुभाषी सहायता के माध्यम से सरकारी जानकारी हर नागरिक तक पहुँचाना हमारा लक्ष्य है।",
         district: "प्रारंभिक जिला: यादगीर, कर्नाटक",
-        footer: "AI नागरिक सहायक | यादगीर, कर्नाटक"
+        footer: "AI नागरिक सहायक | यादगीर, कर्नाटक",
+        clearChat: "चैट साफ़ करें",
+        searchResults: "खोज परिणाम",
+        searching: "खोजा जा रहा है...",
+        noResults: "कोई मिलती-जुलती जानकारी नहीं मिली। दूसरा शब्द आज़माएँ।",
+        exploreButton: "देखें",
     }
 
 };
@@ -134,9 +160,12 @@ languageSelector.addEventListener("change", function () {
     });
 
     // Translate search placeholder
+
     const searchBox = document.getElementById("searchBox");
 
+if (searchBox) {
     searchBox.placeholder = words.searchPlaceholder;
+}
 
     // Update page language
     document.documentElement.lang = selectedLanguage;
@@ -150,18 +179,18 @@ if (serviceContent && serviceContent.style.display !== "none") {
         // Refresh the currently open detail page
         if (currentServiceCategory === "scholarships") {
             showScholarshipDetails(currentDetailType);
-        } 
+        }
         else if (currentServiceCategory === "government") {
             showGovernmentDetails(currentDetailType);
-        } 
+        }
         else if (currentServiceCategory === "medical") {
             showMedicalDetails(currentDetailType);
-        } 
+        }
         else if (currentServiceCategory === "agriculture") {
             showAgricultureDetails(currentDetailType);
         }
 
-    } 
+    }
     else if (currentServiceCategory) {
 
         // Refresh the subcategory list
@@ -179,6 +208,7 @@ if (serviceContent && serviceContent.style.display !== "none") {
 const chatMessages = document.getElementById("chatMessages");
 const userInput = document.getElementById("userMessage");
 const sendButton = document.getElementById("sendButton");
+const clearChatButton = document.getElementById("clearChatButton");
 
 // Display a message in the chat window
 function displayMessage(message, sender) {
@@ -199,7 +229,20 @@ function displayMessage(message, sender) {
 
     chatMessages.scrollTop = chatMessages.scrollHeight;
 }
+// Show typing indicator
+function showTypingIndicator() {
 
+    const typingDiv = document.createElement("div");
+
+    typingDiv.classList.add("bot-message", "typing-indicator");
+    typingDiv.textContent = "AI Assistant is typing...";
+
+    chatMessages.appendChild(typingDiv);
+
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+
+    return typingDiv;
+}
 
 // Identify the topic of the question
 function identifyTopic(message) {
@@ -230,26 +273,29 @@ function identifyTopic(message) {
 // CONNECT CHATBOT TO FLASK BACKEND
 // =================================
 
+
+
 async function sendMessage() {
 
     const message = userInput.value.trim();
 
-    if (message === "") {
+    if (message === "" || sendButton.disabled) {
         return;
     }
 
-    // Display user's message
     displayMessage(message, "user-message");
 
-    // Clear input field
     userInput.value = "";
 
-    // Get selected language
     const language = languageSelector.value;
+
+    // Disable Send button while processing
+    sendButton.disabled = true;
+
+    const typingIndicator = showTypingIndicator();
 
     try {
 
-        // Send question to Python backend
         const response = await fetch("http://127.0.0.1:5001/chat", {
 
             method: "POST",
@@ -271,21 +317,66 @@ async function sendMessage() {
             throw new Error(data.error || "Something went wrong");
         }
 
-        // Display backend response
+        typingIndicator.remove();
+
         displayMessage(data.reply, "bot-message");
 
     } catch (error) {
 
         console.error("Chatbot Error:", error);
 
-        displayMessage(
-            "Sorry! Unable to connect to the server. Please try again.",
-            "bot-message"
-        );
+        typingIndicator.remove();
+
+        let errorMessage =
+            "Something went wrong. Please try again.";
+
+        if (error instanceof TypeError) {
+            errorMessage =
+                "Unable to connect to the server. Please check your connection and try again.";
+        } else if (error.message) {
+            errorMessage = error.message;
+        }
+
+        displayMessage(errorMessage, "bot-message");
+
+    } finally {
+
+        // Enable Send button again
+        sendButton.disabled = false;
 
     }
 
 }
+
+ // Clear chatbot conversation
+
+clearChatButton.addEventListener("click", function () {
+
+    // Ask for confirmation
+    const confirmClear = confirm(
+        "Are you sure you want to clear the entire conversation?"
+    );
+
+    if (!confirmClear) {
+        return;
+    }
+
+    // Clear conversation
+    chatMessages.innerHTML = "";
+
+    // Restore welcome message
+    const welcomeMessage = document.createElement("div");
+
+    welcomeMessage.classList.add("bot-message");
+    welcomeMessage.setAttribute("data-i18n", "chatWelcome");
+    welcomeMessage.textContent =
+        translations[languageSelector.value].chatWelcome;
+
+    chatMessages.appendChild(welcomeMessage);
+
+});
+
+
 
 
 // Send button click
@@ -300,112 +391,150 @@ userInput.addEventListener("keydown", function(event) {
     }
 
 });
+
 // =================================
 // WEBSITE SEARCH FUNCTIONALITY
+// CONNECTED TO FLASK BACKEND
 // =================================
 
 const searchBox = document.getElementById("searchBox");
 const searchButton = document.getElementById("searchButton");
 
-// Create a search results area
+// Create search results area
 const searchResults = document.createElement("div");
 searchResults.id = "searchResults";
 
-document.querySelector(".welcome").appendChild(searchResults);
+const welcomeSection = document.querySelector(".welcome");
 
-// Categories and related keywords
-const searchCategories = [
-    {
-        name: "Scholarships",
-        keywords: ["scholarship", "student", "education", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "విద్యార్థి", "छात्रवृत्ति"],
-        category: "scholarships"
-    },
-    {
-        name: "Government Schemes",
-        keywords: ["government", "scheme", "yojana", "pm-kisan", "ಯೋಜನೆ", "పథకం", "योजना"],
-        category: "government"
-    },
-    {
-        name: "Medical Assistance",
-        keywords: ["medical", "hospital", "health", "doctor", "ಆರೋಗ್ಯ", "వైద్య", "स्वास्थ्य"],
-        category: "medical"
-    },
-    {
-        name: "Agriculture",
-        keywords: ["agriculture", "farmer", "farming", "crop", "subsidy", "ಕೃಷಿ", "రైతు", "किसान"],
-        category: "agriculture"
-    }
-];
+if (welcomeSection) {
+    welcomeSection.appendChild(searchResults);
+}
 
 // Search function
-function searchWebsite() {
 
-    const query = searchBox.value.trim().toLowerCase();
+async function searchWebsite() {
+
+    const query = searchBox.value.trim();
+
+    const language = languageSelector.value;
+    const words = translations[language];
 
     searchResults.innerHTML = "";
 
-    if (query === "") {
-        searchResults.textContent = "Please enter something to search.";
-        return;
-    }
-
-    const matchedCategories = searchCategories.filter(item => {
-
-        return item.name.toLowerCase().includes(query) ||
-            item.keywords.some(keyword => keyword.includes(query) || query.includes(keyword));
-
-    });
-
-    if (matchedCategories.length === 0) {
-
+    if (query.length < 2) {
         searchResults.textContent =
-            "No matching categories found. Try searching for Agriculture, Scholarships, Government Schemes or Medical Assistance.";
-
+            words.searchPlaceholder;
         return;
     }
 
     const heading = document.createElement("h3");
-    heading.textContent = "Search Results";
+    heading.textContent = words.searchResults;
     searchResults.appendChild(heading);
 
-    matchedCategories.forEach(item => {
+    const loading = document.createElement("p");
+    loading.textContent = words.searching;
+    searchResults.appendChild(loading);
 
-        const result = document.createElement("div");
-        result.className = "service-card";
+    try {
 
-        const title = document.createElement("h3");
-        title.textContent = item.name;
+        const params = new URLSearchParams({
+            q: query,
+            lang: language
+        });
 
-        const button = document.createElement("button");
-        button.textContent = "Explore";
+        const response = await fetch(
+            `http://127.0.0.1:5001/api/search?${params.toString()}`
+        );
 
-        button.addEventListener("click", function() {
+        const data = await response.json();
 
-    window.openService(item.category);
+        searchResults.innerHTML = "";
+        searchResults.appendChild(heading);
 
-});
+        if (!response.ok) {
+            throw new Error(data.message || "Search failed.");
+        }
 
+        if (!data.data || data.data.length === 0) {
 
-        result.appendChild(title);
-        result.appendChild(button);
+            searchResults.textContent = words.noResults;
+            return;
+        }
 
-        searchResults.appendChild(result);
+        data.data.forEach(item => {
+    const result = document.createElement("div");
+    result.className = "service-card";
 
+    const title = document.createElement("h3");
+    title.textContent = getLocalizedText(item.name, language);
+
+    const category = document.createElement("p");
+    category.textContent = getLocalizedCategory(item.category, language);
+    const description = document.createElement("p");
+
+    const descriptionValue =
+        item.details?.description ||
+        item.details?.benefits ||
+        "More information is available.";
+
+    description.textContent =
+        getLocalizedText(descriptionValue, language);
+
+    const button = document.createElement("button");
+    button.textContent = words.exploreButton;
+
+    button.addEventListener("click", function() {
+        const categoryMap = {
+            "Scholarships": "scholarships",
+            "Government Schemes": "government",
+            "Medical Assistance": "medical",
+            "Agriculture": "agriculture"
+        };
+
+        const englishCategory =
+            getLocalizedText(item.category, "en");
+
+        const selectedCategory = categoryMap[englishCategory];
+
+        if (selectedCategory) {
+            window.openService(selectedCategory);
+        }
     });
 
+    result.appendChild(title);
+    result.appendChild(category);
+    result.appendChild(description);
+    result.appendChild(button);
+
+    searchResults.appendChild(result);
+});
+
+    } catch (error) {
+
+        console.error("Search Error:", error);
+
+        searchResults.textContent =
+            "Unable to search right now. Please try again.";
+
+    }
 }
 
+
 // Search button click
-searchButton.addEventListener("click", searchWebsite);
+if (searchButton) {
+    searchButton.addEventListener("click", searchWebsite);
+}
 
 // Search using Enter key
-searchBox.addEventListener("keydown", function(event) {
+if (searchBox) {
+    searchBox.addEventListener("keydown", function(event) {
 
-    if (event.key === "Enter") {
-        searchWebsite();
-    }
+        if (event.key === "Enter") {
+            searchWebsite();
+        }
 
-});
+    });
+}
 
 
 window.openService = function(category) {
@@ -582,6 +711,88 @@ currentDetailType = null;
         hi: "विवरण देखें"
     };
 
+
+if (category === "government") {
+
+    // Function to create a government scheme card
+    function createGovernmentCard(title, description, schemeId) {
+
+        const cardDiv = document.createElement("div");
+        cardDiv.className = "scholarship-card";
+
+        const heading = document.createElement("h3");
+        heading.textContent = title;
+
+        const descriptionText = document.createElement("p");
+        descriptionText.textContent = description;
+
+        const button = document.createElement("button");
+        button.textContent = buttonText[lang] || buttonText.en;
+
+        button.addEventListener("click", function() {
+            showGovernmentDetails(schemeId);
+        });
+
+        cardDiv.appendChild(heading);
+        cardDiv.appendChild(descriptionText);
+        cardDiv.appendChild(button);
+
+        details.appendChild(cardDiv);
+    }
+
+    // 1. Display all existing translated scheme cards first
+    content.cards.forEach(function(card) {
+
+        createGovernmentCard(
+            card[0],
+            card[1],
+            card[2]
+        );
+
+    });
+
+    // 2. Load additional schemes from the backend
+    fetch("http://127.0.0.1:5001/api/schemes")
+        .then(response => {
+
+            if (!response.ok) {
+                throw new Error("Unable to load government schemes.");
+            }
+
+            return response.json();
+        })
+        .then(result => {
+
+            if (result.status !== "Success") {
+                throw new Error("Government schemes could not be loaded.");
+            }
+
+            result.data.forEach(scheme => {
+
+                // Avoid displaying PM-KISAN twice
+                if (scheme.id.toUpperCase() === "PM_KISAN") {
+                    return;
+                }
+
+                // Display additional schemes from the backend
+                const lang = languageSelector.value;
+const localizedScheme = scheme.translations?.[lang] || scheme;
+
+createGovernmentCard(
+    "🏛️ " + (localizedScheme.name || scheme.name),
+    localizedScheme.description || scheme.description,
+    scheme.id
+);
+
+            });
+
+        })
+        .catch(error => {
+            console.error("Government schemes error:", error);
+        });
+
+} else {
+
     content.cards.forEach(function(card) {
 
         const cardDiv = document.createElement("div");
@@ -600,8 +811,6 @@ currentDetailType = null;
 
             if (category === "scholarships") {
                 showScholarshipDetails(card[2]);
-            } else if (category === "government") {
-                showGovernmentDetails(card[2]);
             } else if (category === "medical") {
                 showMedicalDetails(card[2]);
             } else if (category === "agriculture") {
@@ -617,6 +826,9 @@ currentDetailType = null;
         details.appendChild(cardDiv);
 
     });
+
+}
+
 
     document.getElementById("serviceContent").scrollIntoView({
         behavior: "smooth"
@@ -1147,12 +1359,7 @@ currentDetailType = type;
 
             <h3>${lang === "kn" ? "ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್" : lang === "te" ? "అధికారిక వెబ్‌సైట్" : lang === "hi" ? "आधिकारिक वेबसाइट" : "Official Website"}</h3>
 
-            <p>
-                <a href="${info.website}" target="_blank"
-                   rel="noopener noreferrer" class="official-link">
-                    ${text.website}
-                </a>
-            </p>
+            ${getSchemeActionButtons(type, selectedInfo.title, info.website)}
 
             <p class="info-note">${text.note}</p>
 
@@ -1315,6 +1522,200 @@ currentDetailType = type;
     };
 
     const lang = languageSelector.value;
+        // Load details for backend-added government schemes
+    if (!["pmkisan", "ayushman", "awas"].includes(type)) {
+
+        fetch("http://127.0.0.1:5001/api/schemes")
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error("Unable to load scheme details.");
+                }
+                return response.json();
+            })
+            .then(result => {
+
+                const scheme = result.data.find(item => item.id === type);
+                // Get scheme information in the selected language
+
+
+                if (!scheme) {
+                    throw new Error("Scheme not found.");
+                }
+                const localizedScheme = scheme.translations?.[lang] || scheme;
+                    const sectionTitles = {
+                    en: {
+                        overview: "Overview",
+                        benefits: "Benefits",
+                        eligibility: "Eligibility",
+                        documents: "Required Documents",
+                        process: "Application Process",
+                        website: "Official Website",
+                        back: "Back to Government Schemes"
+                    },
+                    kn: {
+                        overview: "ಅವಲೋಕನ",
+                        benefits: "ಪ್ರಯೋಜನಗಳು",
+                        eligibility: "ಅರ್ಹತೆ",
+                        documents: "ಅಗತ್ಯ ದಾಖಲೆಗಳು",
+                        process: "ಅರ್ಜಿ ಪ್ರಕ್ರಿಯೆ",
+                        website: "ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್",
+                        back: "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ"
+                    },
+                    te: {
+                        overview: "అవలోకనం",
+                        benefits: "ప్రయోజనాలు",
+                        eligibility: "అర్హత",
+                        documents: "అవసరమైన పత్రాలు",
+                        process: "దరఖాస్తు ప్రక్రియ",
+                        website: "అధికారిక వెబ్‌సైట్",
+                        back: "ప్రభుత్వ పథకాలకు తిరిగి వెళ్ళండి"
+                    },
+                    hi: {
+                        overview: "विवरण",
+                        benefits: "लाभ",
+                        eligibility: "पात्रता",
+                        documents: "आवश्यक दस्तावेज़",
+                        process: "आवेदन प्रक्रिया",
+                        website: "आधिकारिक वेबसाइट",
+                        back: "सरकारी योजनाओं पर वापस जाएँ"
+                    }
+                };
+
+                const labels = sectionTitles[lang] || sectionTitles.en;
+                document.getElementById("serviceTitle").textContent =
+    localizedScheme.name || scheme.name;
+const details = document.getElementById("serviceDetails");
+details.innerHTML = "";
+
+// Use the same main layout as scholarship details
+const detailContainer = document.createElement("div");
+detailContainer.className = "scholarship-detail";
+
+// Overview
+const overviewHeading = document.createElement("h3");
+overviewHeading.textContent = labels.overview;
+
+const overviewText = document.createElement("p");
+overviewText.textContent =
+    localizedScheme.description || scheme.description;
+detailContainer.appendChild(overviewHeading);
+detailContainer.appendChild(overviewText);
+
+// Benefits
+const benefitsHeading = document.createElement("h3");
+benefitsHeading.textContent = labels.benefits;
+
+const benefitsText = document.createElement("p");
+benefitsText.textContent =
+    localizedScheme.benefits || scheme.benefits;
+detailContainer.appendChild(benefitsHeading);
+detailContainer.appendChild(benefitsText);
+
+// Eligibility Criteria
+const eligibilityHeading = document.createElement("h3");
+eligibilityHeading.textContent = labels.eligibility;
+
+const eligibilityText = document.createElement("p");
+eligibilityText.textContent =
+    localizedScheme.eligibility || scheme.eligibility;
+detailContainer.appendChild(eligibilityHeading);
+detailContainer.appendChild(eligibilityText);
+
+// Required Documents
+const documentsHeading = document.createElement("h3");
+documentsHeading.textContent = labels.documents;
+
+const documentsList = document.createElement("ul");
+
+(localizedScheme.required_documents || scheme.required_documents || []).forEach(documentName => {
+const item = document.createElement("li");
+    item.textContent = documentName;
+    documentsList.appendChild(item);
+});
+
+detailContainer.appendChild(documentsHeading);
+detailContainer.appendChild(documentsList);
+
+// Application Process
+const processHeading = document.createElement("h3");
+processHeading.textContent = labels.process;
+
+const processList = document.createElement("ol");
+
+(localizedScheme.application_process || scheme.application_process || []).forEach(step => {
+        const item = document.createElement("li");
+    item.textContent = step;
+    processList.appendChild(item);
+});
+
+detailContainer.appendChild(processHeading);
+detailContainer.appendChild(processList);
+
+// Official Website
+const websiteHeading = document.createElement("h3");
+websiteHeading.textContent = labels.website;
+
+detailContainer.appendChild(websiteHeading);
+
+if (scheme.official_link) {
+    const link = document.createElement("a");
+    link.href = scheme.official_link;
+    link.textContent = "Visit Official Website ↗";
+    link.className = "official-link";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    detailContainer.appendChild(link);
+    const recordButton = document.createElement("button");
+
+recordButton.textContent = "Add to My Applications";
+recordButton.type = "button";
+
+recordButton.addEventListener("click", function() {
+    recordExternalApplication(
+        scheme.id,
+        localizedScheme.name || scheme.name,
+        "Government Schemes"
+    );
+});
+
+detailContainer.appendChild(recordButton);
+}
+
+// Additional Information
+if (localizedScheme.status_note || scheme.status_note) {
+        const note = document.createElement("p");
+    note.className = "info-note";
+    note.textContent = scheme.status_note;
+    note.textContent = localizedScheme.status_note || scheme.status_note;
+    detailContainer.appendChild(note);
+}
+
+// Back Button
+const backButton = document.createElement("button");
+backButton.textContent = "← " + labels.back;
+
+backButton.addEventListener("click", function() {
+    openService("government");
+});
+
+detailContainer.appendChild(backButton);
+
+details.appendChild(detailContainer);
+
+document.getElementById("serviceContent").scrollIntoView({
+    behavior: "smooth"
+});
+
+            })
+            .catch(error => {
+                console.error("Scheme details error:", error);
+                document.getElementById("serviceDetails").textContent =
+                    "Unable to load scheme details. Please try again.";
+            });
+
+        return;
+    }
     const info = schemes[type]?.[lang] || schemes[type]?.en;
 
     if (!info) return;
@@ -1352,6 +1753,10 @@ currentDetailType = type;
                    rel="noopener noreferrer" class="official-link">
                     ${info.website} ↗
                 </a>
+                <br><br>
+                <button type="button" id="recordGovernmentApplicationButton">
+                Add to My ApplicationsS
+                </button>
             </p>
 
             <p class="info-note">${info.note}</p>
@@ -1360,10 +1765,19 @@ currentDetailType = type;
                 ${info.back}
             </button>
 
-        </div>
+                </div>
     `;
-};
 
+    document
+        .getElementById("recordGovernmentApplicationButton")
+        .addEventListener("click", function() {
+            trackSchemeApplication(
+    type,
+    info.title,
+    "Government Schemes"
+);
+        });
+};
 
 
 
@@ -1506,6 +1920,15 @@ currentDetailType = type;
             <p><a href="${medicalInfo[type].website}" target="_blank" rel="noopener noreferrer" class="official-link">${text[5]}</a></p>
 
             <p class="info-note">${text[6]}</p>
+            <button
+    type="button"
+    onclick="trackSchemeApplication(
+        '${type}',
+        '${info.title}',
+        'Medical Assistance'
+    )">
+    Add to My Applications
+</button>
 
             <button onclick="openService('medical')">${text[7]}</button>
         </div>
@@ -1654,6 +2077,15 @@ currentDetailType = type;
             <p><a href="${agricultureInfo[type].website}" target="_blank" rel="noopener noreferrer" class="official-link">${text[5]}</a></p>
 
             <p class="info-note">${text[6]}</p>
+            <button
+    type="button"
+    onclick="trackSchemeApplication(
+        '${type}',
+        '${info.title}',
+        'Agriculture'
+    )">
+    Add to My Applications
+</button>
 
             <button onclick="openService('agriculture')">${text[7]}</button>
         </div>
@@ -1694,7 +2126,7 @@ currentDetailType = type;
             Visit Official Website ↗
         </a>
     `;
-};  
+};
 
 // BACK TO MAIN SERVICES
 window.backToServices = function() {
@@ -1719,7 +2151,6 @@ window.backToServices = function() {
 // AUTHENTICATION SYSTEM
 
 const AUTH_API_URL = "http://127.0.0.1:5001";
-
 const authSection = document.getElementById("authSection");
 const loginForm = document.getElementById("loginForm");
 const registerForm = document.getElementById("registerForm");
@@ -1896,12 +2327,15 @@ async function loadProfile() {
 
         // ADMIN LOGIN
         if (user.role === "admin") {
-            userDashboard.style.display = "none";
-            document.getElementById("adminDashboard").style.display = "block";
+    userDashboard.style.display = "none";
+    document.getElementById("adminDashboard").style.display = "block";
 
-            await loadAdminUsers();
-            return;
-        }
+    await loadAdminUsers();
+    await loadAdminSchemes();
+    await loadAdminApplications();
+
+    return;
+}
 
         // NORMAL USER LOGIN
         document.getElementById("adminDashboard").style.display = "none";
@@ -1944,6 +2378,9 @@ async function loadAdminUsers() {
         }
 
         totalUsers.textContent = `Total Users: ${data.total_users}`;
+        // Update dashboard registered citizens statistic
+document.getElementById("totalCitizensStat").textContent =
+    data.total_users;
 
         if (data.users.length === 0) {
             usersList.innerHTML = `
@@ -2177,9 +2614,12 @@ async function deleteScheme(schemeId) {
     }
 }
 
+
 // REGISTRATION
 document.getElementById("registerFormElement").addEventListener("submit", async (e) => {
     e.preventDefault();
+
+    const authMessage = document.getElementById("authMessage");
 
     const details = {
         full_name: document.getElementById("registerName").value.trim(),
@@ -2189,29 +2629,42 @@ document.getElementById("registerFormElement").addEventListener("submit", async 
         district: document.getElementById("registerDistrict").value.trim()
     };
 
+    authMessage.textContent = "Registering...";
+    authMessage.style.color = "blue";
+
     try {
         const response = await fetch(`${AUTH_API_URL}/api/register`, {
             method: "POST",
-            headers: {"Content-Type": "application/json"},
+            headers: {
+                "Content-Type": "application/json"
+            },
             body: JSON.stringify(details)
         });
 
         const data = await response.json();
-        authMessage.textContent = data.message;
 
         if (response.ok) {
-            document.getElementById("registerFormElement").reset();
-            registerForm.style.display = "none";
-            loginForm.style.display = "block";
             authMessage.textContent = "Registration successful! Please log in.";
+            authMessage.style.color = "green";
 
+            document.getElementById("registerFormElement").reset();
+
+            document.getElementById("registerForm").style.display = "none";
+            document.getElementById("loginForm").style.display = "block";
+
+        } else {
+            authMessage.textContent = data.message || "Registration failed.";
+            authMessage.style.color = "red";
         }
 
     } catch (error) {
         authMessage.textContent = "Unable to connect to server.";
-        console.error(error);
+        authMessage.style.color = "red";
+
+        console.error("Registration error:", error);
     }
 });
+
 
 // LOGOUT
 
@@ -2264,6 +2717,7 @@ loadProfile();
 
 
 // LOAD USER APPLICATIONS
+
 async function loadApplications() {
     const applicationList = document.getElementById("applicationList");
 
@@ -2275,35 +2729,531 @@ async function loadApplications() {
         const data = await response.json();
 
         if (!response.ok) {
-            applicationList.textContent = data.message || "Unable to load applications.";
+            applicationList.textContent =
+                data.message || "Unable to load applications.";
             return;
         }
 
-        applicationList.innerHTML = "";
-
-        if (data.applications.length === 0) {
-            applicationList.textContent = "You have not submitted any applications yet.";
+        if (!data.applications || data.applications.length === 0) {
+            applicationList.innerHTML = `
+                <p class="empty-applications">
+                    No application records found.
+                </p>
+            `;
             return;
         }
 
-        data.applications.forEach(application => {
-            const item = document.createElement("div");
+        applicationList.innerHTML = `
+            <h3>My Application Records</h3>
 
-            const heading = document.createElement("h4");
-            heading.textContent = application.scheme_name;
+            <div class="application-table-container">
+                <table class="application-table">
+                    <thead>
+                        <tr>
+                            <th>Application ID</th>
+                            <th>Scheme Name</th>
+                            <th>Category</th>
+                            <th>Application Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
 
-            const status = document.createElement("p");
-            status.textContent = "Status: " + application.status;
+                    <tbody>
+                        ${data.applications.map(application => {
+                            const date = application.submitted_at
+                                ? new Date(application.submitted_at)
+                                    .toLocaleDateString("en-IN")
+                                : "Not available";
 
-            item.appendChild(heading);
-            item.appendChild(status);
-
-            applicationList.appendChild(item);
-        });
+                            return `
+                                <tr>
+                                    <td>${application.id}</td>
+                                    <td>${application.scheme_name}</td>
+                                    <td>${application.category || "Scholarships"}</td>
+                                    <td>${date}</td>
+                                    <td>
+                                        <span class="application-status">
+                                            ${application.status}
+                                        </span>
+                                    </td>
+                                </tr>
+                            `;
+                        }).join("")}
+                    </tbody>
+                </table>
+            </div>
+        `;
 
     } catch (error) {
         console.error("Applications error:", error);
-        applicationList.textContent = "Unable to load applications.";
+        applicationList.textContent =
+            "Unable to connect to the server.";
     }
 }
 
+// RECORD A SCHEME FOR APPLICATION TRACKING
+window.trackSchemeApplication = async function(
+    schemeId,
+    schemeName,
+    category = "Scholarships"
+) {
+    try {
+        const profileResponse = await fetch(`${AUTH_API_URL}/api/profile`, {
+            credentials: "include"
+        });
+
+        if (!profileResponse.ok) {
+            alert("Please log in to track this scheme.");
+            authSection.style.display = "block";
+            userDashboard.style.display = "none";
+            return;
+        }
+
+        const details = {
+            scheme_id: schemeId,
+            scheme_name: schemeName,
+            category: category,
+            application_details:
+                "Citizen selected this scheme for application tracking. Actual application must be completed on the official portal."
+        };
+
+        const response = await fetch(`${AUTH_API_URL}/api/applications`, {
+            method: "POST",
+            credentials: "include",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(details)
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            alert(data.message || "Unable to track this scheme.");
+            return;
+        }
+
+        alert("Scheme added to My Applications successfully!");
+
+        await loadApplications();
+
+    } catch (error) {
+        console.error("Application tracking error:", error);
+        alert("Unable to connect to the server.");
+    }
+};
+// CREATE APPLY AND TRACK BUTTONS
+window.getSchemeActionButtons = function(
+    schemeId,
+    schemeName,
+    website,
+    category = "Scholarships"
+) {
+    const lang = languageSelector.value || "en";
+
+    const labels = {
+        en: {
+            apply: "Apply Now ↗",
+            track: "Add to My Applications"
+        },
+        kn: {
+            apply: "ಈಗ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ↗",
+            track: "ನನ್ನ ಅರ್ಜಿಗಳಿಗೆ ಸೇರಿಸಿ"
+        },
+        te: {
+            apply: "ఇప్పుడే దరఖాస్తు చేయండి ↗",
+            track: "నా దరఖాస్తులకు జోడించండి"
+        },
+        hi: {
+            apply: "अभी आवेदन करें ↗",
+            track: "मेरे आवेदनों में जोड़ें"
+        }
+    };
+
+    const text = labels[lang] || labels.en;
+
+    return `
+        <div class="scheme-action-buttons">
+            <a href="${website}"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="official-link">
+                ${text.apply}
+            </a>
+
+            <button type="button"
+                onclick="trackSchemeApplication(
+                    '${schemeId}',
+                    '${schemeName.replace(/'/g, "\\'")}',
+                    '${category}'
+                )">
+                ${text.track}
+            </button>
+        </div>
+    `;
+};
+
+// =====================================
+// RECORD APPLICATION FROM ANY CATEGORY
+// =====================================
+
+async function recordExternalApplication(schemeId, schemeName, category) {
+
+    const confirmed = confirm(
+        `Have you completed your application for ${schemeName} on the official website?`
+    );
+
+    if (!confirmed) {
+        return;
+    }
+
+    try {
+        const response = await fetch(`${AUTH_API_URL}/api/applications`, {
+            method: "POST",
+            credentials: "include",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                scheme_id: schemeId,
+                scheme_name: schemeName,
+                category: category,
+                application_details: "Citizen confirmed that the application was submitted through the official website."
+            })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            alert(data.message || "Unable to record application.");
+            return;
+        }
+
+        alert("Your application has been recorded successfully!");
+
+        await loadApplications();
+
+    } catch (error) {
+        console.error("Application recording error:", error);
+        alert("Unable to connect to the server.");
+    }
+}
+
+// =====================================
+// LOAD ALL APPLICATIONS - ADMIN
+// =====================================
+async function loadAdminApplications() {
+    const list = document.getElementById("adminApplicationsList");
+    const total = document.getElementById("totalApplications");
+
+    if (!list || !total) return;
+
+    try {
+        const response = await fetch(
+            `${AUTH_API_URL}/api/admin/applications`,
+            { credentials: "include" }
+        );
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            list.innerHTML = `
+                <tr><td colspan="7">
+                    ${result.message || "Unable to load applications."}
+                </td></tr>`;
+            return;
+        }
+
+        total.textContent = `Total Applications: ${result.total_applications}`;
+        // Update dashboard application statistics
+document.getElementById("totalApplicationsStat").textContent =
+    result.total_applications;
+
+const approvedCount = result.applications.filter(
+    application => application.status === "Approved"
+).length;
+
+const pendingCount = result.applications.filter(
+    application =>
+        application.status === "Submitted" ||
+        application.status === "Under Review"
+).length;
+const rejectedCount = result.applications.filter(
+    application => application.status === "Rejected"
+).length;
+
+document.getElementById("rejectedApplicationsStat").textContent =
+    rejectedCount;
+
+document.getElementById("approvedApplicationsStat").textContent =
+    approvedCount;
+
+document.getElementById("pendingApplicationsStat").textContent =
+    pendingCount;
+
+
+// Calculate application status counts
+const submittedCount = result.applications.filter(
+    application => application.status === "Submitted"
+).length;
+
+const underReviewCount = result.applications.filter(
+    application => application.status === "Under Review"
+).length;
+
+// Calculate chart percentages
+const totalCount = result.total_applications;
+
+const getPercentage = count =>
+    totalCount > 0 ? (count / totalCount) * 100 : 0;
+
+// Update chart bars
+document.getElementById("submittedBar").style.width =
+    getPercentage(submittedCount) + "%";
+
+document.getElementById("underReviewBar").style.width =
+    getPercentage(underReviewCount) + "%";
+
+document.getElementById("approvedBar").style.width =
+    getPercentage(approvedCount) + "%";
+
+document.getElementById("rejectedBar").style.width =
+    getPercentage(rejectedCount) + "%";
+
+
+// Force bright chart colours
+document.getElementById("submittedBar").style.setProperty(
+    "background-color", "#00B7FF", "important"
+);
+
+document.getElementById("underReviewBar").style.setProperty(
+    "background-color", "#FFD600", "important"
+);
+
+document.getElementById("approvedBar").style.setProperty(
+    "background-color", "#00E676", "important"
+);
+
+document.getElementById("rejectedBar").style.setProperty(
+    "background-color", "#FF1744", "important"
+);
+
+
+// Display chart counts
+document.getElementById("submittedCount").textContent =
+    submittedCount;
+
+document.getElementById("underReviewCount").textContent =
+    underReviewCount;
+
+document.getElementById("approvedCount").textContent =
+    approvedCount;
+
+document.getElementById("rejectedCount").textContent =
+    rejectedCount;
+
+
+        if (!result.applications || result.applications.length === 0) {
+            list.innerHTML = `
+                <tr><td colspan="7">
+                    No applications found.
+                </td></tr>`;
+            return;
+        }
+
+        const escapeHTML = value =>
+            String(value ?? "").replace(/[&<>"']/g, char => ({
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#39;"
+            })[char]);
+
+        list.innerHTML = result.applications.map(application => {
+            const date = application.submitted_at
+                ? new Date(
+                    application.submitted_at.replace(" ", "T")
+                ).toLocaleString()
+                : "N/A";
+
+
+return `
+    <tr>
+        <td>${application.id}</td>
+        <td>${escapeHTML(application.citizen_name || application.full_name || "Unknown")}</td>
+        <td>${escapeHTML(application.email)}</td>
+        <td>${escapeHTML(application.scheme_name)}</td>
+        <td>${escapeHTML(application.category)}</td>
+        <td>${escapeHTML(date)}</td>
+        <td>
+            <select id="status-${application.id}">
+                ${["Submitted", "Under Review", "Approved", "Rejected"]
+                    .map(status => `
+                        <option value="${status}"
+                            ${application.status === status ? "selected" : ""}>
+                            ${status}
+                        </option>
+                    `).join("")}
+            </select>
+        </td>
+        <td>
+            <button type="button"
+                onclick="updateApplicationStatus(${application.id})">
+                Update
+            </button>
+        </td>
+    </tr>
+`;
+
+        }).join("");
+
+    } catch (error) {
+        console.error("Admin applications error:", error);
+        list.innerHTML = `
+            <tr><td colspan="7">
+                Unable to connect to the server.
+            </td></tr>`;
+    }
+}
+
+async function updateApplicationStatus(applicationId) {
+    const statusElement = document.getElementById(
+        `status-${applicationId}`
+    );
+
+    const newStatus = statusElement.value;
+
+    try {
+        const response = await fetch(
+            `${AUTH_API_URL}/api/admin/applications/${applicationId}`,
+            {
+                method: "PUT",
+                credentials: "include",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    status: newStatus
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            alert(data.message || "Unable to update status.");
+            return;
+        }
+
+        alert("Application status updated successfully!");
+        await loadAdminApplications();
+
+    } catch (error) {
+        console.error("Status update error:", error);
+        alert("Unable to connect to the server.");
+    }
+}
+
+
+// =====================================
+// SEARCH AND FILTER ADMIN APPLICATIONS
+// =====================================
+
+function filterAdminApplications() {
+    const searchInput = document.getElementById("applicationSearch");
+    const categoryFilter = document.getElementById("applicationCategoryFilter");
+    const statusFilter = document.getElementById("applicationStatusFilter");
+    const table = document.getElementById("adminApplicationsList");
+
+    if (!searchInput || !categoryFilter || !statusFilter || !table) return;
+
+    const searchText = searchInput.value.toLowerCase().trim();
+    const selectedCategory = categoryFilter.value.toLowerCase();
+    const selectedStatus = statusFilter.value.toLowerCase();
+
+    const rows = table.querySelectorAll("tr");
+
+
+rows.forEach(row => {
+    const rowText = row.textContent.toLowerCase();
+
+    const rowCategory = row.cells[4]
+        ? row.cells[4].textContent.trim().toLowerCase()
+        : "";
+
+    const statusDropdown = row.cells[6]?.querySelector("select");
+
+    const rowStatus = statusDropdown
+        ? statusDropdown.value.trim().toLowerCase()
+        : "";
+
+    const matchesSearch = rowText.includes(searchText);
+
+    const matchesCategory =
+        selectedCategory === "" ||
+        rowCategory === selectedCategory;
+
+    const matchesStatus =
+        selectedStatus === "" ||
+        rowStatus === selectedStatus;
+
+    row.style.display =
+        matchesSearch && matchesCategory && matchesStatus
+            ? ""
+            : "none";
+});
+
+}
+function getLocalizedText(value, language) {
+
+    if (typeof value === "string") {
+        return value;
+    }
+
+    if (Array.isArray(value)) {
+        return value.join(", ");
+    }
+
+    if (value && typeof value === "object") {
+        return value[language] || value.en ||
+            Object.values(value).find(
+                item => typeof item === "string"
+            ) || "Information unavailable";
+    }
+
+    return "Information unavailable";
+}
+function getLocalizedCategory(category, language) {
+    const englishCategory = getLocalizedText(category, "en");
+
+    const categoryTranslations = {
+        "Scholarships": {
+            en: "Scholarships",
+            kn: "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+            te: "స్కాలర్‌షిప్‌లు",
+            hi: "छात्रवृत्तियां"
+        },
+        "Government Schemes": {
+            en: "Government Schemes",
+            kn: "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+            te: "ప్రభుత్వ పథకాలు",
+            hi: "सरकारी योजनाएं"
+        },
+        "Medical Assistance": {
+            en: "Medical Assistance",
+            kn: "ವೈದ್ಯಕೀಯ ನೆರವು",
+            te: "వైద్య సహాయం",
+            hi: "चिकित्सा सहायता"
+        },
+        "Agriculture": {
+            en: "Agriculture",
+            kn: "ಕೃಷಿ",
+            te: "వ్యవసాయం",
+            hi: "कृषि"
+        }
+    };
+
+    return categoryTranslations[englishCategory]?.[language]
+        || englishCategory;
+}
