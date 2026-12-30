@@ -22,6 +22,13 @@ CORS(
     ]
 )
 app.register_blueprint(auth_bp)
+# Handle malformed JSON requests
+@app.errorhandler(400)
+def handle_bad_request(error):
+    return jsonify({
+        "error": "Invalid request. Please check the request data.",
+        "status": "Error"
+    }), 400
 # Load scholarship database
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
