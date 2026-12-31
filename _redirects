@@ -1,0 +1,2 @@
+/api/* https://ai-based-information-assistance-system.onrender.com/api/:splat 200
+/chat https://ai-based-information-assistance-system.onrender.com/chat 200
